@@ -132,7 +132,7 @@
 | 棋兵K指挥队 `V353U037` | C | [选定稿](source-sheets/V353U037--cc6a9f731325.png) |
 | 跌跌 `V353U038` | C | [选定稿](source-sheets/V353U038--1b2a8712e167.png) |
 | 乐森偶 `V353U039` | C | [选定稿](source-sheets/V353U039--8eb9f0a2e8a2.png) |
-| 机器犬 `V353U040` | C | [选定稿](source-sheets/V353U040--7a48e48636e7.png) |
+| 机器犬 · 扳手 `V353U040` | F 头部融合稿 · 2026-12-13 | [定稿](source-sheets/V353U040--890120e9eca8.png) · [原 C 稿归档](source-sheets/V353U040--7a48e48636e7.png) |
 | 积木智者 `V353U041` | A | [选定稿](source-sheets/V353U041--4c16e238b1ca.png) |
 | 火星漫游者 `V353U042` | B | [选定稿](source-sheets/V353U042--fd842ae5dfbd.png) |
 | 火种货柜领袖 `V353U043` | C | [选定稿](source-sheets/V353U043--e6fd2b3b5707.png) · [head_or_master](established-details/M11-posture-r8.png) |
